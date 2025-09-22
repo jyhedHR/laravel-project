@@ -1,0 +1,45 @@
+
+/* Simple, normal card styling for ArticleCard */
+.article-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    padding: 16px;
+    margin-bottom: 16px;
+    max-width: 720px;
+}
+
+.article-card__header {
+    margin-bottom: 10px;
+}
+
+.article-card__title {
+    font-size: 1.25rem;
+    margin: 0 0 4px 0;
+    color: #222;
+}
+
+.article-card__author {
+    font-size: 0.875rem;
+    margin: 0;
+    color: #666;
+}
+
+.article-card__body {
+    font-size: 1rem;
+    color: #333;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.article-card__footer {
+    margin-top: 12px;
+    text-align: right;
+}
+
+.article-card__read-more {
+    text-decoration: none;
+    font-size: 0.9rem;
+    color: #1a73e8;
+}
